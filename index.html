@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Teacher's Day! 🌟</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation Buttons (Fixed Sidebar for Tech Feel) -->
+    <nav class="nav-sidebar">
+        <button onclick="showSection('hero')" class="nav-btn active">🌸 Home</button>
+        <button onclick="showSection('message')" class="nav-btn">🖋️ Message</button>
+        <button onclick="showSection('animated')" class="nav-btn">💫 Thanks</button>
+        <button onclick="showSection('ending')" class="nav-btn">💐 End</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section active">
+        <div class="hero-content">
+            <h1 class="glowing-text">Happy Teacher’s Day to the Best Mentor Ever! 🌟</h1>
+            <p class="hero-sub">From your student : Areeba Yaqoob💻</p>
+            <div class="hero-animation">✨</div>
+        </div>
+    </section>
+
+    <!-- Message Section -->
+    <section id="message" class="section">
+        <div class="message-content">
+            <h2>Dear Sir, 🌹</h2>
+            <div id="typingText" class="typing-effect">
+                You are not just a <b>Teacher</b>; you are the spark that ignited my love for coding and web development. Your patience, wisdom, and kindness have shaped me into who I am today. I have no words to express my gratitude , You were the only <i>motivator , supporter</i> , when i was nothing and had no support—Jzakallah for being the best mentor! 😊🙏 From the bottom of my heart, Happy Teacher's Day! 🎉
+            </div>
+            <p class="message-sub">With deepest respect and love, Your Student 💖</p>
+        </div>
+    </section>
+
+    <!-- Animated Text/Photos Section -->
+    <section id="animated" class="section">
+        <div class="animated-content">
+            <h2>A Special Quote for You 📜</h2>
+            <div class="fade-in-text">
+                <blockquote>"A good teacher can inspire hope, ignite the imagination, and instill a love of learning." – Brad Henry</blockquote>
+                <p class="thank-you-note">Jzakallah for inspiring me every day, Sir! 🌈✨</p>
+            </div>
+            <!-- Placeholder for photo: Add <img src="assets/teacher-photo.jpg" alt="Teacher Photo"> if you have one -->
+        </div>
+    </section>
+
+    <!-- Ending Section -->
+    <section id="ending" class="section">
+        <div class="ending-content">
+            <h2>Jzakallah, Sir! 🙌</h2>
+            <p class="ending-msg">Your lessons will always guide my code and life. Happy Teacher's Day! 🎂</p>
+            <div id="confetti" class="confetti-animation"></div>
+            <button onclick="showSection('hero')" class="back-btn">← Back to Home</button>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
